@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #005CA9;
+  --color-accent: #F37021;
+  --color-primary-dark: #004481;
+  --color-accent-dark: #D95D14;
+}
+
+/* Custom styles can go here */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+}
+
