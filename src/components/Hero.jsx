@@ -80,7 +80,7 @@ export default function Hero() {
           >
             <div className="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative group">
               <img
-                src={siteData.images.hero}
+                src="/local.png"
                 alt="Lotérica Leãozinho"
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
               />

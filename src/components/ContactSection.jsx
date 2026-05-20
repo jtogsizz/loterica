@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Phone, MessageCircle, MapPin, Clock } from 'lucide-react';
+import { Phone, MessageCircle, Clock } from 'lucide-react';
 import { siteData } from '../data/siteData';
 
 export default function ContactSection() {

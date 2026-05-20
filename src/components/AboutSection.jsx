@@ -5,7 +5,7 @@ export default function AboutSection() {
   return (
     <section id="sobre" className="py-24 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="max-w-4xl mx-auto">
 
           {/* Text Content */}
           <motion.div
@@ -13,7 +13,7 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="flex flex-col justify-center order-2 lg:order-1"
+            className="flex flex-col justify-center"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6">
               Sobre a Lotérica Leãozinho
@@ -41,24 +41,6 @@ export default function AboutSection() {
                 <h4 className="text-lg font-bold text-slate-900 mb-1">Proximidade</h4>
                 <p className="text-sm text-slate-500">O carinho de um comércio local.</p>
               </div>
-            </div>
-          </motion.div>
-
-          {/* Image */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="order-1 lg:order-2"
-          >
-            <div className="aspect-square rounded-3xl overflow-hidden shadow-xl relative group">
-              <img
-                src={siteData.images.about}
-                alt="Equipe Lotérica Leãozinho"
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent pointer-events-none" />
             </div>
           </motion.div>
 

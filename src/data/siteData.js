@@ -1,5 +1,5 @@
-// Dados principais do site
 // Atualizar informações quando necessário
+import logo from '../assets/images/loterica.png';
 
 export const siteData = {
   name: "Lotérica Leãozinho",
@@ -165,8 +165,8 @@ export const siteData = {
   // URLs de imagens placeholder (Unsplash) para visual premium inicial
   // O usuário pode substituir por imagens locais na pasta assets/images/
   images: {
-    hero: "/loterica.png",
-    about: "/loterica.png",
+    hero: logo,
+    about: logo,
     location: "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800",
     featured: "https://images.unsplash.com/photo-1563013544-824ae14f4196?auto=format&fit=crop&q=80&w=1200"
   }
